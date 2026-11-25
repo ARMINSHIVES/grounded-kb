@@ -1,0 +1,2747 @@
+{
+"source": "https://api.openalex.org/{domains,fields,subfields} fetched 2026-11-22, CC0",
+"domains": [
+{
+"id": "3",
+"name": "Physical Sciences",
+"description": "branch of natural science that studies non-living systems"
+},
+{
+"id": "2",
+"name": "Social Sciences",
+"description": "branch of science focused on societies and the relationships among individuals within those societies"
+},
+{
+"id": "4",
+"name": "Health Sciences",
+"description": "branch of science focused on human health and disease prevention, diagnosis, treatment, and management"
+},
+{
+"id": "1",
+"name": "Life Sciences",
+"description": "branch of science that involve the scientific study of life – such as microorganisms, plants, and animals including human beings"
+}
+],
+"fields": [
+{
+"id": "31",
+"name": "Physics and Astronomy",
+"description": "study of matter and its motion, along with related concepts such as energy and force",
+"domain": "3"
+},
+{
+"id": "33",
+"name": "Social Sciences",
+"description": "academic disciplines concerned with society and the relationships between individuals in society",
+"domain": "2"
+},
+{
+"id": "27",
+"name": "Medicine",
+"description": "field of study for diagnosing, treating and preventing disease",
+"domain": "4"
+},
+{
+"id": "12",
+"name": "Arts and Humanities",
+"description": "examination of human culture, including art, literature, philosophy, history, and artifacts",
+"domain": "2"
+},
+{
+"id": "11",
+"name": "Agricultural and Biological Sciences",
+"description": "study of plant and animal biology for food, fuel, fiber, and reclamation, including environmental and economic impacts",
+"domain": "1"
+},
+{
+"id": "22",
+"name": "Engineering",
+"description": "practice of using natural science, mathematics, and the engineering design process to solve technical problems",
+"domain": "3"
+},
+{
+"id": "17",
+"name": "Computer Science",
+"description": "study of computation",
+"domain": "3"
+},
+{
+"id": "23",
+"name": "Environmental Science",
+"description": "interdisciplinary field that studies human interaction with the environment",
+"domain": "3"
+},
+{
+"id": "14",
+"name": "Business, Management and Accounting",
+"description": "administration of a commercial enterprise",
+"domain": "2"
+},
+{
+"id": "13",
+"name": "Biochemistry, Genetics and Molecular Biology",
+"description": "study of chemical processes in living organisms",
+"domain": "1"
+},
+{
+"id": "19",
+"name": "Earth and Planetary Sciences",
+"description": "all fields of natural science related to the planet Earth and other planets",
+"domain": "3"
+},
+{
+"id": "20",
+"name": "Economics, Econometrics and Finance",
+"description": "social science that studies the production, distribution, and consumption of goods and services",
+"domain": "2"
+},
+{
+"id": "25",
+"name": "Materials Science",
+"description": "research, discovery and design of physical materials (especially solids)",
+"domain": "3"
+},
+{
+"id": "16",
+"name": "Chemistry",
+"description": "branch of physical science concerned with the composition, structure and properties of matter",
+"domain": "3"
+},
+{
+"id": "32",
+"name": "Psychology",
+"description": "study of mental functions and behaviours",
+"domain": "2"
+},
+{
+"id": "26",
+"name": "Mathematics",
+"description": "area of knowledge that includes the topics of numbers, formulas and related structures, shapes and the spaces in which they are contained, and quantities and their changes",
+"domain": "3"
+},
+{
+"id": "28",
+"name": "Neuroscience",
+"description": "scientific study of the nervous system",
+"domain": "1"
+},
+{
+"id": "24",
+"name": "Immunology and Microbiology",
+"description": "study of the immune system and microorganisms, including their roles in health and disease",
+"domain": "1"
+},
+{
+"id": "36",
+"name": "Health Professions",
+"description": "field encompassing a wide range of disciplines focused on health care, treatment, and advice, including public health and occupational therapy",
+"domain": "4"
+},
+{
+"id": "21",
+"name": "Energy",
+"description": "study of energy in physical systems, its sources, technology, management, and impact on sustainability",
+"domain": "3"
+},
+{
+"id": "18",
+"name": "Decision Sciences",
+"description": "branch of applied probability theory",
+"domain": "2"
+},
+{
+"id": "29",
+"name": "Nursing",
+"description": "caring for people who are sick or injured",
+"domain": "4"
+},
+{
+"id": "35",
+"name": "Dentistry",
+"description": "branch of medicine dealing with oral health and teeth",
+"domain": "4"
+},
+{
+"id": "30",
+"name": "Pharmacology, Toxicology and Pharmaceutics",
+"description": "branch of biology concerning drugs",
+"domain": "1"
+},
+{
+"id": "15",
+"name": "Chemical Engineering",
+"description": "branch of science that applies physical sciences and life sciences together with applied mathematics and economics to produce, transform, transport, and properly use chemicals, materials and energy",
+"domain": "3"
+},
+{
+"id": "34",
+"name": "Veterinary",
+"description": "branch of medicine that deals with the prevention, management, diagnosis, and treatment of disease, disorder, and injury in non-human animals",
+"domain": "4"
+}
+],
+"subfields": [
+{
+"id": "3106",
+"name": "Nuclear and High Energy Physics",
+"description": "physics of elementary particles at high energies",
+"alt": [
+"HEP"
+],
+"wikidata": "Q350265",
+"field": "31"
+},
+{
+"id": "1110",
+"name": "Plant Science",
+"description": "science of plant life",
+"alt": [
+"plant sciences",
+"plant biology",
+"phytology",
+"phytobiology",
+"botanical science"
+],
+"wikidata": "Q441",
+"field": "11"
+},
+{
+"id": "3304",
+"name": "Education",
+"description": "transmission of knowledge and skills",
+"alt": [],
+"wikidata": "Q8434",
+"field": "33"
+},
+{
+"id": "1202",
+"name": "History",
+"description": "past events and their tracks or records",
+"alt": [],
+"wikidata": "Q309",
+"field": "12"
+},
+{
+"id": "3312",
+"name": "Sociology and Political Science",
+"description": "academic disciplines concerned with society and the relationships between individuals in society",
+"alt": [
+"social sciences",
+"social sciences (general)",
+"political sciences"
+],
+"wikidata": "Q34749",
+"field": "33"
+},
+{
+"id": "3320",
+"name": "Political Science and International Relations",
+"description": "academic discipline",
+"alt": [
+"international relations"
+],
+"wikidata": "Q55659900",
+"field": "33"
+},
+{
+"id": "1208",
+"name": "Literature and Literary Theory",
+"description": "polysemous term referring to a written art form, and the set of all literary works",
+"alt": [],
+"wikidata": "Q8242",
+"field": "12"
+},
+{
+"id": "2208",
+"name": "Electrical and Electronic Engineering",
+"description": "electrical engineering discipline which utilizes nonlinear and active electrical components to design electronic circuits, devices, and their systems",
+"alt": [
+"electronics engineering",
+"electronics and communications engineering",
+"electronics"
+],
+"wikidata": "Q126095",
+"field": "22"
+},
+{
+"id": "3308",
+"name": "Law",
+"description": "system of rules and guidelines, generally backed by governmental authority",
+"alt": [
+"body of law",
+"legal system",
+"legal regime"
+],
+"wikidata": "Q7748",
+"field": "33"
+},
+{
+"id": "1312",
+"name": "Molecular Biology",
+"description": "branch of biology that deals with the molecular basis of biological activity",
+"alt": [
+"molbio"
+],
+"wikidata": "Q7202",
+"field": "13"
+},
+{
+"id": "2002",
+"name": "Economics and Econometrics",
+"description": "social science that studies the production, distribution, and consumption of goods and services",
+"alt": [
+"economics as a science"
+],
+"wikidata": "Q8134",
+"field": "20"
+},
+{
+"id": "2739",
+"name": "Public Health, Environmental and Occupational Health",
+"description": "science and art of preventing disease, prolonging life and promoting health through organized efforts and informed choices of society, organizations, public and private, communities and individuals",
+"alt": [
+"public aspects of medicine",
+"community health",
+"health service",
+"public health service",
+"public hygiene",
+"social hygiene"
+],
+"wikidata": "Q189603",
+"field": "27"
+},
+{
+"id": "1105",
+"name": "Ecology, Evolution, Behavior and Systematics",
+"description": "scientific study of the relationships between living organisms",
+"alt": [
+"ecological science"
+],
+"wikidata": "Q7150",
+"field": "11"
+},
+{
+"id": "2746",
+"name": "Surgery",
+"description": "medical specialty",
+"alt": [
+"surgical procedure",
+"surgical specialty"
+],
+"wikidata": "Q40821",
+"field": "27"
+},
+{
+"id": "1213",
+"name": "Visual Arts and Performing Arts",
+"description": "an expansive category encompassing creative disciplines that engage the senses and express human creativity and imagination",
+"alt": [
+"visual art",
+"fine arts",
+"fine art"
+],
+"wikidata": "Q36649",
+"field": "12"
+},
+{
+"id": "1203",
+"name": "Language and Linguistics",
+"description": "structured system of communication",
+"alt": [
+"speech",
+"system of communication",
+"linguistics",
+"ways to talk"
+],
+"wikidata": "Q315",
+"field": "12"
+},
+{
+"id": "2210",
+"name": "Mechanical Engineering",
+"description": "engineering discipline",
+"alt": [
+"machine construction"
+],
+"wikidata": "Q101333",
+"field": "22"
+},
+{
+"id": "1212",
+"name": "Religious studies",
+"description": "objective study of religion",
+"alt": [
+"study of religion",
+"ethnography of religion"
+],
+"wikidata": "Q34187",
+"field": "12"
+},
+{
+"id": "2505",
+"name": "Materials Chemistry",
+"description": "study of the synthesis, structure, and properties of solid phase materials",
+"alt": [],
+"wikidata": "Q908684",
+"field": "25"
+},
+{
+"id": "2705",
+"name": "Cardiology and Cardiovascular Medicine",
+"description": "branch of medicine dealing with disorders of the heart as well as parts of the circulatory system",
+"alt": [
+"cardiovascular medicine"
+],
+"wikidata": "Q10379",
+"field": "27"
+},
+{
+"id": "2205",
+"name": "Civil and Structural Engineering",
+"description": "engineering discipline specializing in design, construction and maintenance of the built environment",
+"alt": [
+"municipal engineering"
+],
+"wikidata": "Q77590",
+"field": "22"
+},
+{
+"id": "1605",
+"name": "Organic Chemistry",
+"description": "subdiscipline within chemistry involving the scientific study of carbon-based compounds, hydrocarbons, and their derivatives",
+"alt": [],
+"wikidata": "Q11351",
+"field": "16"
+},
+{
+"id": "1702",
+"name": "Artificial Intelligence",
+"description": "field of computer science and engineering practices for intelligence demonstrated by machines and intelligent agents",
+"alt": [
+"AI",
+"A.I.",
+"Machine intelligence",
+"Artificially intelligent",
+"Artificial intelligence (AI)",
+"Artificial Intelligence (AI)",
+"Machine understanding",
+"Simulated intelligence",
+"Artificial Intelligence, a.i.",
+"Computational Rationality",
+"Intelligent machine",
+"A I",
+"Machine thought",
+"Artificially intelligent beings",
+"Machines that can think",
+"AI software",
+"Artificial smartness"
+],
+"wikidata": "Q11660",
+"field": "17"
+},
+{
+"id": "1211",
+"name": "Philosophy",
+"description": "study of the truths and principles of being, knowledge, or conduct",
+"alt": [],
+"wikidata": "Q5891",
+"field": "12"
+},
+{
+"id": "2303",
+"name": "Ecology",
+"description": "scientific study of the relationships between living organisms",
+"alt": [
+"ecological science"
+],
+"wikidata": "Q7150",
+"field": "23"
+},
+{
+"id": "1204",
+"name": "Archeology (arts and humanities)",
+"description": "study of the past via material culture",
+"alt": [],
+"wikidata": "Q23498",
+"field": "12"
+},
+{
+"id": "3316",
+"name": "Cultural Studies",
+"description": "academic field of critical theory and literary criticism",
+"alt": [
+"Ethnic, Cultural Minority, Gender, and Group Studies",
+"culturology",
+"cultural research"
+],
+"wikidata": "Q1143546",
+"field": "33"
+},
+{
+"id": "2730",
+"name": "Oncology",
+"description": "branch of medicine dealing with cancer",
+"alt": [],
+"wikidata": "Q162555",
+"field": "27"
+},
+{
+"id": "3203",
+"name": "Clinical Psychology",
+"description": "integration of science and clinical knowledge for the purpose of relieving psychologically based dysfunction",
+"alt": [],
+"wikidata": "Q199906",
+"field": "32"
+},
+{
+"id": "1408",
+"name": "Strategy and Management",
+"description": "high-level plan to achieve objectives in uncertain conditions",
+"alt": [
+"strategies"
+],
+"wikidata": "Q185451",
+"field": "14"
+},
+{
+"id": "1710",
+"name": "Information Systems",
+"description": "academic study of systems with a specific reference to information and the complementary networks of hardware and software that people and organizations use to collect, filter, process, create and also distribute data",
+"alt": [],
+"wikidata": "Q64812807",
+"field": "17"
+},
+{
+"id": "3107",
+"name": "Atomic and Molecular Physics, and Optics",
+"description": "branch of physics",
+"alt": [],
+"wikidata": "Q489328",
+"field": "31"
+},
+{
+"id": "2725",
+"name": "Infectious Diseases",
+"description": "disease caused by infection of pathogenic biological agents in a host organism",
+"alt": [
+"pestilence",
+"disease by infectious agent",
+"Infectious",
+"infection",
+"ID",
+"Clinical Infection",
+"Infectious Diseases and Manifestations",
+"Infectious Disorder",
+"communicable disease",
+"communicable diseases",
+"zymotic disease",
+"zymotic diseases"
+],
+"wikidata": "Q18123741",
+"field": "27"
+},
+{
+"id": "1109",
+"name": "Insect Science",
+"description": "scientific study of insects",
+"alt": [
+"insect biology"
+],
+"wikidata": "Q39286",
+"field": "11"
+},
+{
+"id": "1210",
+"name": "Music",
+"description": "art/activity of creating art using sound",
+"alt": [
+"creating music",
+"musical art"
+],
+"wikidata": "Q638",
+"field": "12"
+},
+{
+"id": "2207",
+"name": "Control and Systems Engineering",
+"description": "engineering discipline that applies control theory to design systems with desired behaviors, focusing on the development and implementation of control systems in machinery, processes, and automation",
+"alt": [],
+"wikidata": "Q96703125",
+"field": "22"
+},
+{
+"id": "3103",
+"name": "Astronomy and Astrophysics",
+"description": "scientific study of celestial objects and phenomena",
+"alt": [
+"Astronomical"
+],
+"wikidata": "Q333",
+"field": "31"
+},
+{
+"id": "1103",
+"name": "Animal Science and Zoology",
+"description": "scientific study of animals",
+"alt": [
+"animal biology",
+"animal science",
+"zoological science"
+],
+"wikidata": "Q431",
+"field": "11"
+},
+{
+"id": "2728",
+"name": "Clinical Neurology",
+"description": "medical specialty dealing with disorders of the nervous system",
+"alt": [
+"Neuro",
+"neuromedicine"
+],
+"wikidata": "Q83042",
+"field": "27"
+},
+{
+"id": "1707",
+"name": "Computer Vision and Pattern Recognition",
+"description": "computerized information extraction from images",
+"alt": [],
+"wikidata": "Q844240",
+"field": "17"
+},
+{
+"id": "3204",
+"name": "Developmental and Educational Psychology",
+"description": "scientific study of changes that occur in human beings over the course of their lives",
+"alt": [],
+"wikidata": "Q175002",
+"field": "32"
+},
+{
+"id": "1705",
+"name": "Computer Networks and Communications",
+"description": "network that allows computers to share resources and communicate with each other",
+"alt": [
+"computer network technologies and services",
+"network",
+"computer networks",
+"Computer Communication Networks",
+"Computer Communication Network"
+],
+"wikidata": "Q1301371",
+"field": "17"
+},
+{
+"id": "2003",
+"name": "Finance",
+"description": "academic discipline studying businesses, financing, investments and protection of economic value",
+"alt": [],
+"wikidata": "Q43015",
+"field": "20"
+},
+{
+"id": "1207",
+"name": "History and Philosophy of Science",
+"description": "academic discipline",
+"alt": [
+"HPS"
+],
+"wikidata": "Q5774812",
+"field": "12"
+},
+{
+"id": "1604",
+"name": "Inorganic Chemistry",
+"description": "study of the synthesis and behavior of inorganic and organometallic compounds",
+"alt": [],
+"wikidata": "Q11165",
+"field": "16"
+},
+{
+"id": "1402",
+"name": "Accounting",
+"description": "measurement, processing and communication of financial information about economic entities",
+"alt": [
+"accountancy"
+],
+"wikidata": "Q4116214",
+"field": "14"
+},
+{
+"id": "1106",
+"name": "Food Science",
+"description": "applied science devoted to the study of food",
+"alt": [
+"bromatology",
+"food science and technology",
+"culinary science"
+],
+"wikidata": "Q1637030",
+"field": "11"
+},
+{
+"id": "1406",
+"name": "Marketing",
+"description": "study and process of promoting, distributing, and selling products or services to customers",
+"alt": [
+"mktg",
+"PR",
+"public relations",
+"publicity",
+"communications",
+"promotion",
+"sales"
+],
+"wikidata": "Q39809",
+"field": "14"
+},
+{
+"id": "2740",
+"name": "Pulmonary and Respiratory Medicine",
+"description": "branch of medicine concerned with the diagnosis, treatment, and prevention of diseases affecting the lungs and respiratory system, including asthma, COPD, and pulmonary infections",
+"alt": [],
+"wikidata": "Q96730933",
+"field": "27"
+},
+{
+"id": "1311",
+"name": "Genetics",
+"description": "science of genes, heredity, and variation in living organisms",
+"alt": [
+"genetic science"
+],
+"wikidata": "Q7162",
+"field": "13"
+},
+{
+"id": "1910",
+"name": "Oceanography",
+"description": "branch of Earth science that studies the ocean",
+"alt": [
+"oceanology",
+"ocean science",
+"ocean sciences"
+],
+"wikidata": "Q43518",
+"field": "19"
+},
+{
+"id": "2712",
+"name": "Endocrinology, Diabetes and Metabolism",
+"description": "medical specialty focusing on the endocrine system, its diseases, and their treatment, including diabetes management and metabolic disorders affecting hormone balance and body function",
+"alt": [
+"Endocrinol Diabetes Metab J"
+],
+"wikidata": "Q96320251",
+"field": "27"
+},
+{
+"id": "1803",
+"name": "Management Science and Operations Research",
+"description": "study of problem-solving in human organizations",
+"alt": [
+"MS"
+],
+"wikidata": "Q2414942",
+"field": "18"
+},
+{
+"id": "1407",
+"name": "Organizational Behavior and Human Resource Management",
+"description": "study of human behavior in organizational settings",
+"alt": [
+"Human Behavior in Organization",
+"organisational behaviour"
+],
+"wikidata": "Q19483216",
+"field": "14"
+},
+{
+"id": "3305",
+"name": "Geography, Planning and Development",
+"description": "science that studies the terrestrial surface, the societies that inhabit it and the territories, landscapes, places or regions that form it when interacting with each other",
+"alt": [
+"geographical science",
+"geography (general)"
+],
+"wikidata": "Q1071",
+"field": "33"
+},
+{
+"id": "2202",
+"name": "Aerospace Engineering",
+"description": "branch of engineering",
+"alt": [
+"aeronautical engineering"
+],
+"wikidata": "Q3798668",
+"field": "22"
+},
+{
+"id": "2805",
+"name": "Cognitive Neuroscience",
+"description": "scientific field concerned with cognition",
+"alt": [],
+"wikidata": "Q1138951",
+"field": "28"
+},
+{
+"id": "1902",
+"name": "Atmospheric Science",
+"description": "umbrella term for the study of the atmosphere",
+"alt": [
+"atmospherology"
+],
+"wikidata": "Q757520",
+"field": "19"
+},
+{
+"id": "2105",
+"name": "Renewable Energy, Sustainability and the Environment",
+"description": "energy collected from renewable resources",
+"alt": [],
+"wikidata": "Q12705",
+"field": "21"
+},
+{
+"id": "3309",
+"name": "Library and Information Sciences",
+"description": "professional training program merging of the two fields library science and information science",
+"alt": [
+"LIS",
+"library and information studies",
+"Library and information science"
+],
+"wikidata": "Q13420675",
+"field": "33"
+},
+{
+"id": "2312",
+"name": "Water Science and Technology",
+"description": "emphasis of groundwater and surface water in the understanding of water resource systems",
+"alt": [],
+"wikidata": "Q122739993",
+"field": "23"
+},
+{
+"id": "2713",
+"name": "Epidemiology",
+"description": "study of the patterns, causes, and effects of health and disease conditions",
+"alt": [],
+"wikidata": "Q133805",
+"field": "27"
+},
+{
+"id": "3314",
+"name": "Anthropology",
+"description": "scientific study of humans, human behavior, and societies",
+"alt": [],
+"wikidata": "Q23404",
+"field": "33"
+},
+{
+"id": "2302",
+"name": "Ecological Modeling",
+"description": "computational or theoretical approach to ecology",
+"alt": [
+"ecological modelling"
+],
+"wikidata": "Q114110264",
+"field": "23"
+},
+{
+"id": "2720",
+"name": "Hematology",
+"description": "study of blood, the blood-forming organs, and blood diseases",
+"alt": [
+"haematology"
+],
+"wikidata": "Q103824",
+"field": "27"
+},
+{
+"id": "1111",
+"name": "Soil Science",
+"description": "study of soil as a natural resource on the surface of the earth",
+"alt": [
+"pedology"
+],
+"wikidata": "Q9161265",
+"field": "11"
+},
+{
+"id": "3315",
+"name": "Communication",
+"description": "act of conveying intended meaning",
+"alt": [
+"expression",
+"expressing",
+"to express"
+],
+"wikidata": "Q11024",
+"field": "33"
+},
+{
+"id": "2204",
+"name": "Biomedical Engineering",
+"description": "application of engineering principles and design concepts to medicine and biology",
+"alt": [
+"medical electronics",
+"medical engineering"
+],
+"wikidata": "Q327092",
+"field": "22"
+},
+{
+"id": "1906",
+"name": "Geochemistry and Petrology",
+"description": "scientific study of the chemical composition of the Earth and other planets, focusing on the processes and conditions that influence the formation, structure, and composition of rocks and minerals",
+"alt": [],
+"wikidata": "Q93786009",
+"field": "19"
+},
+{
+"id": "2403",
+"name": "Immunology",
+"description": "branch of medicine studying the immune system",
+"alt": [
+"allergy and immunology"
+],
+"wikidata": "Q101929",
+"field": "24"
+},
+{
+"id": "3207",
+"name": "Social Psychology",
+"description": "scientific study of social effects on people's thoughts, feelings, and behaviors",
+"alt": [],
+"wikidata": "Q161272",
+"field": "32"
+},
+{
+"id": "2206",
+"name": "Computational Mechanics",
+"description": "discipline concerned with the use of computational methods to study mechanics",
+"alt": [],
+"wikidata": "Q919765",
+"field": "22"
+},
+{
+"id": "2306",
+"name": "Global and Planetary Change",
+"description": "planetary-scale changes in the Earth system",
+"alt": [],
+"wikidata": "Q737514",
+"field": "23"
+},
+{
+"id": "1107",
+"name": "Forestry",
+"description": "science and craft of creating, managing, using, conserving and repairing forests, woodlands, and associated resources for human and environmental benefits",
+"alt": [],
+"wikidata": "Q38112",
+"field": "11"
+},
+{
+"id": "2741",
+"name": "Radiology, Nuclear Medicine and Imaging",
+"description": "specialty that uses medical imaging to diagnose and treat diseases seen within the body",
+"alt": [],
+"wikidata": "Q77604",
+"field": "27"
+},
+{
+"id": "2211",
+"name": "Mechanics of Materials",
+"description": "behavior of solid objects subject to stresses and strains",
+"alt": [
+"strength theory"
+],
+"wikidata": "Q240553",
+"field": "22"
+},
+{
+"id": "3600",
+"name": "General Health Professions",
+"description": "type of profession",
+"alt": [
+"health professions",
+"health occupation",
+"health occupations",
+"health care profession"
+],
+"wikidata": "Q3922583",
+"field": "36"
+},
+{
+"id": "2731",
+"name": "Ophthalmology",
+"description": "field of medicine treating eye disorders",
+"alt": [
+"eye care",
+"eye medicine",
+"opthalmology"
+],
+"wikidata": "Q161437",
+"field": "27"
+},
+{
+"id": "2215",
+"name": "Building and Construction",
+"description": "economic activity that consists of the building or assembling of a building or infrastructure",
+"alt": [
+"Industriegewerkschaft Bau, Steine, Erden"
+],
+"wikidata": "Q385378",
+"field": "22"
+},
+{
+"id": "2209",
+"name": "Industrial and Manufacturing Engineering",
+"description": "discipline of engineering dealing with various manufacturing sciences and practices including the research, design and development of systems, processes, machines, tools, and equipment",
+"alt": [],
+"wikidata": "Q11049265",
+"field": "22"
+},
+{
+"id": "2504",
+"name": "Electronic, Optical and Magnetic Materials",
+"description": "substance that can occur in different amounts, all with some similar [mixture of some] characteristics, and with which objects can be made",
+"alt": [
+"substance with uniform characteristics",
+"substance with some constant properties",
+"consistent substance of variable amount",
+"substance",
+"base material",
+"materials",
+"engineering material",
+"engineering materials"
+],
+"wikidata": "Q214609",
+"field": "25"
+},
+{
+"id": "3318",
+"name": "Gender Studies",
+"description": "interdisciplinary academic field devoted to analysing gender identity and gendered representation",
+"alt": [
+"gender research",
+"gender theory",
+"LGBT+ research"
+],
+"wikidata": "Q1662673",
+"field": "33"
+},
+{
+"id": "2308",
+"name": "Management, Monitoring, Policy and Law",
+"description": "system of rules and guidelines, generally backed by governmental authority",
+"alt": [
+"body of law",
+"legal system",
+"legal regime"
+],
+"wikidata": "Q7748",
+"field": "23"
+},
+{
+"id": "2735",
+"name": "Pediatrics, Perinatology and Child Health",
+"description": "field of medicine dealing with the care of children",
+"alt": [
+"pædiatrics",
+"pediatric medicine",
+"paediatrics",
+"paediatric medicine"
+],
+"wikidata": "Q123028",
+"field": "27"
+},
+{
+"id": "1209",
+"name": "Museology",
+"description": "study of museums",
+"alt": [
+"museum studies",
+"museum science"
+],
+"wikidata": "Q460162",
+"field": "12"
+},
+{
+"id": "2000",
+"name": "General Economics, Econometrics and Finance",
+"description": "social science that studies the production, distribution, and consumption of goods and services",
+"alt": [
+"economics as a science"
+],
+"wikidata": "Q8134",
+"field": "20"
+},
+{
+"id": "2738",
+"name": "Psychiatry and Mental health",
+"description": "branch of medicine devoted to the study, diagnosis, treatment, and prevention of mental disorders",
+"alt": [],
+"wikidata": "Q7867",
+"field": "27"
+},
+{
+"id": "1205",
+"name": "Classics",
+"description": "study of classical antiquity such as ancient Greece and ancient Rome",
+"alt": [
+"classical studies",
+"classical civilization",
+"Ancient Mediterranean Studies"
+],
+"wikidata": "Q841090",
+"field": "12"
+},
+{
+"id": "2732",
+"name": "Orthopedics and Sports Medicine",
+"description": "branch of medicine dealing with the correction of deformities of bones or muscles",
+"alt": [
+"orthopaedics",
+"orthopedic surgery",
+"orthopaedic surgery"
+],
+"wikidata": "Q216685",
+"field": "27"
+},
+{
+"id": "3104",
+"name": "Condensed Matter Physics",
+"description": "branch of physics dealing with a property of matter",
+"alt": [
+"Physics of Condensed Matter"
+],
+"wikidata": "Q214781",
+"field": "31"
+},
+{
+"id": "2916",
+"name": "Nutrition and Dietetics",
+"description": "field of research",
+"alt": [],
+"wikidata": "Q113129166",
+"field": "29"
+},
+{
+"id": "3310",
+"name": "Linguistics and Language",
+"description": "scientific study of language",
+"alt": [],
+"wikidata": "Q8162",
+"field": "33"
+},
+{
+"id": "1908",
+"name": "Geophysics",
+"description": "study of physical processes and phenomena occurring in the earth and in its vicinity",
+"alt": [],
+"wikidata": "Q46255",
+"field": "19"
+},
+{
+"id": "1602",
+"name": "Analytical Chemistry",
+"description": "study of the separation, identification, and quantification of the chemical components of materials",
+"alt": [],
+"wikidata": "Q2346",
+"field": "16"
+},
+{
+"id": "1405",
+"name": "Management of Technology and Innovation",
+"description": "set of management disciplines that allows organizations to manage their technological fundamentals to create competitive advantage",
+"alt": [
+"management of technology"
+],
+"wikidata": "Q1417293",
+"field": "14"
+},
+{
+"id": "2216",
+"name": "Architecture",
+"description": "both the process and product of planning, designing and construction",
+"alt": [],
+"wikidata": "Q12271",
+"field": "22"
+},
+{
+"id": "1102",
+"name": "Agronomy and Crop Science",
+"description": "science and technology of producing and using plants for food, fuel, fiber, and reclamation",
+"alt": [
+"agriculture",
+"agriculture (general)",
+"scientific agriculture"
+],
+"wikidata": "Q173113",
+"field": "11"
+},
+{
+"id": "1409",
+"name": "Tourism, Leisure and Hospitality Management",
+"description": "study of the hospitality industry.",
+"alt": [],
+"wikidata": "Q15816013",
+"field": "14"
+},
+{
+"id": "2715",
+"name": "Gastroenterology",
+"description": "branch of medicine focused on the digestive system and its disorders",
+"alt": [],
+"wikidata": "Q120569",
+"field": "27"
+},
+{
+"id": "2737",
+"name": "Physiology (medical)",
+"description": "science regarding function of organisms or living systems",
+"alt": [],
+"wikidata": "Q521",
+"field": "27"
+},
+{
+"id": "3322",
+"name": "Urban Studies",
+"description": "interdisciplinary field that examines the development and dynamics of cities and urban spaces",
+"alt": [],
+"wikidata": "Q23578769",
+"field": "33"
+},
+{
+"id": "2604",
+"name": "Applied Mathematics",
+"description": "discipline of mathematics",
+"alt": [],
+"wikidata": "Q33521",
+"field": "26"
+},
+{
+"id": "1306",
+"name": "Cancer Research",
+"description": "research into cancer to identify causes and develop strategies for prevention, diagnosis, treatment, and cure",
+"alt": [],
+"wikidata": "Q3421914",
+"field": "13"
+},
+{
+"id": "2804",
+"name": "Cellular and Molecular Neuroscience",
+"description": "branch of neuroscience",
+"alt": [],
+"wikidata": "Q6896018",
+"field": "28"
+},
+{
+"id": "1104",
+"name": "Aquatic Science",
+"description": "multidisciplinary study of freshwater and marine ecosystems",
+"alt": [
+"aquatic sciences",
+"aquatics"
+],
+"wikidata": "Q4782809",
+"field": "11"
+},
+{
+"id": "2307",
+"name": "Health, Toxicology and Mutagenesis",
+"description": "branch of biology, chemistry, and medicine",
+"alt": [],
+"wikidata": "Q7218",
+"field": "23"
+},
+{
+"id": "3205",
+"name": "Experimental and Cognitive Psychology",
+"description": "subdiscipline of psychology",
+"alt": [],
+"wikidata": "Q23373",
+"field": "32"
+},
+{
+"id": "2507",
+"name": "Polymers and Plastics",
+"description": "substance composed of macromolecules with repeating structural units",
+"alt": [
+"polymers"
+],
+"wikidata": "Q81163",
+"field": "25"
+},
+{
+"id": "2213",
+"name": "Safety, Risk, Reliability and Quality",
+"description": "state of being secure from harm, injury, danger, or other non-desirable outcomes",
+"alt": [],
+"wikidata": "Q10566551",
+"field": "22"
+},
+{
+"id": "2613",
+"name": "Statistics and Probability",
+"description": "study of the collection, analysis, interpretation, and presentation of data",
+"alt": [
+"Stats",
+"Statistical Sciences"
+],
+"wikidata": "Q12483",
+"field": "26"
+},
+{
+"id": "2305",
+"name": "Environmental Engineering",
+"description": "professional engineering discipline related to environmental science",
+"alt": [],
+"wikidata": "Q146326",
+"field": "23"
+},
+{
+"id": "2708",
+"name": "Dermatology",
+"description": "field of medicine dealing with the hair, nails, skin, and its diseases",
+"alt": [
+"Hand foot and mouth"
+],
+"wikidata": "Q171171",
+"field": "27"
+},
+{
+"id": "1703",
+"name": "Computational Theory and Mathematics",
+"description": "area of mathematics",
+"alt": [
+"computation"
+],
+"wikidata": "Q1122491",
+"field": "17"
+},
+{
+"id": "1904",
+"name": "Earth-Surface Processes",
+"description": "term for the surface of the Earth",
+"alt": [
+"ground",
+"surface of the Earth",
+"Earth surface",
+"surface of Earth"
+],
+"wikidata": "Q1349417",
+"field": "19"
+},
+{
+"id": "1911",
+"name": "Paleontology",
+"description": "scientific study of the past of life on Earth through fossils",
+"alt": [
+"palaeontology",
+"palæontology"
+],
+"wikidata": "Q7205",
+"field": "19"
+},
+{
+"id": "2310",
+"name": "Pollution",
+"description": "introduction of contaminants into the natural environment that cause adverse change",
+"alt": [
+"environmental pollution"
+],
+"wikidata": "Q58734",
+"field": "23"
+},
+{
+"id": "2729",
+"name": "Obstetrics and Gynecology",
+"description": "medical specialty",
+"alt": [
+"OB-GYN",
+"OB/GYN",
+"OBG"
+],
+"wikidata": "Q80015",
+"field": "27"
+},
+{
+"id": "2727",
+"name": "Nephrology",
+"description": "medical specialty that concerns itself with the kidneys",
+"alt": [],
+"wikidata": "Q177635",
+"field": "27"
+},
+{
+"id": "1404",
+"name": "Management Information Systems",
+"description": "information system used for decision-making",
+"alt": [
+"MIS"
+],
+"wikidata": "Q61905",
+"field": "14"
+},
+{
+"id": "1100",
+"name": "General Agricultural and Biological Sciences",
+"description": "cultivation of plants and animals to provide useful products",
+"alt": [
+"plant agriculture"
+],
+"wikidata": "Q11451",
+"field": "11"
+},
+{
+"id": "2745",
+"name": "Rheumatology",
+"description": "medical specialty dealing with autoimmune diseases, especially those of joints and connective tissues, including arthritis",
+"alt": [],
+"wikidata": "Q327657",
+"field": "27"
+},
+{
+"id": "1712",
+"name": "Software",
+"description": "non-tangible executable component of a computer",
+"alt": [
+"computer software",
+"computational tool"
+],
+"wikidata": "Q7397",
+"field": "17"
+},
+{
+"id": "2506",
+"name": "Metals and Alloys",
+"description": "mixture or metallic solid solution composed of two or more elements",
+"alt": [
+"alloy designation system",
+"UNS",
+"Metals and Alloys in the Unified Numbering System (UNS)",
+"DS56L-EB",
+"HS-1086"
+],
+"wikidata": "Q37756",
+"field": "25"
+},
+{
+"id": "3313",
+"name": "Transportation",
+"description": "human-directed movement of things or people between locations",
+"alt": [
+"delivery",
+"transit"
+],
+"wikidata": "Q7590",
+"field": "33"
+},
+{
+"id": "2748",
+"name": "Urology",
+"description": "a medical and surgical specialty that focuses on diagnosing and treating disorders of the urinary tract and male reproductive organs",
+"alt": [],
+"wikidata": "Q105650",
+"field": "27"
+},
+{
+"id": "1606",
+"name": "Physical and Theoretical Chemistry",
+"description": "academic field",
+"alt": [],
+"wikidata": "Q321150",
+"field": "16"
+},
+{
+"id": "1607",
+"name": "Spectroscopy",
+"description": "measurement and interpretation of interactions between matter and electromagnetic radiation of varying frequencies",
+"alt": [
+"spectrum analysis",
+"spectral analysis"
+],
+"wikidata": "Q483666",
+"field": "16"
+},
+{
+"id": "2608",
+"name": "Geometry and Topology",
+"description": "branch of mathematics at the intersection between geometry and topology",
+"alt": [],
+"wikidata": "Q5535522",
+"field": "26"
+},
+{
+"id": "2405",
+"name": "Parasitology",
+"description": "branch of biology that studies parasites, their hosts, and the relationship between them",
+"alt": [],
+"wikidata": "Q180502",
+"field": "24"
+},
+{
+"id": "1907",
+"name": "Geology",
+"description": "study of the composition, structure, physical properties, and history of Earth's components, and the processes by which they are shaped",
+"alt": [],
+"wikidata": "Q1069",
+"field": "19"
+},
+{
+"id": "2309",
+"name": "Nature and Landscape Conservation",
+"description": "conservation of nature",
+"alt": [
+"conservation of nature",
+"nature protection",
+"protection of nature",
+"nature maintenance"
+],
+"wikidata": "Q20113959",
+"field": "23"
+},
+{
+"id": "3317",
+"name": "Demography",
+"description": "science that deals with populations and their structures statistically and theoretically",
+"alt": [
+"population research",
+"demographic research"
+],
+"wikidata": "Q37732",
+"field": "33"
+},
+{
+"id": "2721",
+"name": "Hepatology",
+"description": "medical specialty",
+"alt": [],
+"wikidata": "Q668064",
+"field": "27"
+},
+{
+"id": "1912",
+"name": "Space and Planetary Science",
+"description": "science of astronomical objects apparently in orbit around one or more stellar objects within a few light years",
+"alt": [
+"planetology",
+"planetary astronomy",
+"planetary sciences",
+"exoscience"
+],
+"wikidata": "Q104499",
+"field": "19"
+},
+{
+"id": "3500",
+"name": "General Dentistry",
+"description": "branch of medicine dealing with oral health and teeth",
+"alt": [
+"dental medicine",
+"oral medicine",
+"dentista",
+"Dental Medicine"
+],
+"wikidata": "Q12128",
+"field": "35"
+},
+{
+"id": "3306",
+"name": "Health",
+"description": "desirable level of functional or metabolic efficiency of a living being",
+"alt": [],
+"wikidata": "Q12147",
+"field": "33"
+},
+{
+"id": "1307",
+"name": "Cell Biology",
+"description": "scientific discipline that studies cells",
+"alt": [
+"cellular biology",
+"cytology"
+],
+"wikidata": "Q7141",
+"field": "13"
+},
+{
+"id": "2736",
+"name": "Pharmacology (medical)",
+"description": "branch of biology concerning drugs",
+"alt": [
+"therapeutics"
+],
+"wikidata": "Q128406",
+"field": "27"
+},
+{
+"id": "2502",
+"name": "Biomaterials",
+"description": "any substance that has been engineered to interact with biological systems for a medical purpose",
+"alt": [
+"biocompatible material",
+"biocompatible materials"
+],
+"wikidata": "Q865663",
+"field": "25"
+},
+{
+"id": "2103",
+"name": "Fuel Technology",
+"description": "technology used in the extraction, processing and consumption of fuel resources",
+"alt": [],
+"wikidata": "Q118189054",
+"field": "21"
+},
+{
+"id": "2707",
+"name": "Complementary and alternative medicine",
+"description": "form of non-scientific healing",
+"alt": [
+"complementary medicine",
+"CAM",
+"alt medicine",
+"quack medicine",
+"natural health"
+],
+"wikidata": "Q188504",
+"field": "27"
+},
+{
+"id": "2743",
+"name": "Reproductive Medicine",
+"description": "medicine dealing with prevention, diagnosis and management of reproductive problems",
+"alt": [],
+"wikidata": "Q351870",
+"field": "27"
+},
+{
+"id": "3108",
+"name": "Radiation",
+"description": "waves or particles propagating through space or through a medium, carrying energy",
+"alt": [],
+"wikidata": "Q18335",
+"field": "31"
+},
+{
+"id": "3302",
+"name": "Archeology",
+"description": "study of the past via material culture",
+"alt": [],
+"wikidata": "Q23498",
+"field": "33"
+},
+{
+"id": "2703",
+"name": "Anesthesiology and Pain Medicine",
+"description": "medical specialty concerned with anesthesia and perioperative care",
+"alt": [
+"anaesthesia",
+"anaesthetics",
+"anesthesiology"
+],
+"wikidata": "Q615057",
+"field": "27"
+},
+{
+"id": "2203",
+"name": "Automotive Engineering",
+"description": "discipline of engineering",
+"alt": [
+"vehicle engineering"
+],
+"wikidata": "Q124192",
+"field": "22"
+},
+{
+"id": "3109",
+"name": "Statistical and Nonlinear Physics",
+"description": "branch of physics",
+"alt": [],
+"wikidata": "Q677916",
+"field": "31"
+},
+{
+"id": "2404",
+"name": "Microbiology",
+"description": "study of microscopic organisms",
+"alt": [],
+"wikidata": "Q7193",
+"field": "24"
+},
+{
+"id": "3303",
+"name": "Development",
+"description": "multidisciplinary branch of social science which addresses issues of concern to developing countries",
+"alt": [
+"planned city",
+"planned communities",
+"planned cities",
+"planned town",
+"planned settlement"
+],
+"wikidata": "Q651571",
+"field": "33"
+},
+{
+"id": "2610",
+"name": "Mathematical Physics",
+"description": "use of mathematics to solve physics problems",
+"alt": [],
+"wikidata": "Q156495",
+"field": "26"
+},
+{
+"id": "3612",
+"name": "Physical Therapy, Sports Therapy and Rehabilitation",
+"description": "health profession that aims to address the illnesses or injuries that limit a person's abilities to function in everyday lives",
+"alt": [
+"physical therapy"
+],
+"wikidata": "Q186005",
+"field": "36"
+},
+{
+"id": "3504",
+"name": "Oral Surgery",
+"description": "medical specialty",
+"alt": [
+"surgery, oral",
+"maxillofacial and oral surgery",
+"Oral & Maxillofacial Surgery"
+],
+"wikidata": "Q504033",
+"field": "35"
+},
+{
+"id": "1708",
+"name": "Hardware and Architecture",
+"description": "physical components of a computer",
+"alt": [
+"hardware",
+"device",
+"computer component",
+"computer part",
+"PC component",
+"PC part",
+"PC hardware",
+"computer accessory",
+"PC accessory",
+"hw"
+],
+"wikidata": "Q3966",
+"field": "17"
+},
+{
+"id": "2311",
+"name": "Waste Management and Disposal",
+"description": "activities and actions required to manage waste from its inception to its final disposal",
+"alt": [],
+"wikidata": "Q180388",
+"field": "23"
+},
+{
+"id": "1711",
+"name": "Signal Processing",
+"description": "models and analyzes data representations of physical events",
+"alt": [],
+"wikidata": "Q208163",
+"field": "17"
+},
+{
+"id": "3105",
+"name": "Instrumentation",
+"description": "measuring instruments which monitor and control a process",
+"alt": [
+"measuring technology"
+],
+"wikidata": "Q1770203",
+"field": "31"
+},
+{
+"id": "1507",
+"name": "Fluid Flow and Transfer Processes",
+"description": "movement of fluid matter",
+"alt": [
+"current",
+"flow of fluid",
+"flow",
+"stream"
+],
+"wikidata": "Q12142910",
+"field": "15"
+},
+{
+"id": "2734",
+"name": "Pathology and Forensic Medicine",
+"description": "study and diagnosis of disease",
+"alt": [],
+"wikidata": "Q7208",
+"field": "27"
+},
+{
+"id": "1410",
+"name": "Industrial relations",
+"description": "study of the relationship between employers, employees and others",
+"alt": [
+"employment relations",
+"industry relations"
+],
+"wikidata": "Q932071",
+"field": "14"
+},
+{
+"id": "3321",
+"name": "Public Administration",
+"description": "generic term for the administrations that perform tasks of the state, including bodies governed by public law",
+"alt": [
+"administrative organisation",
+"bureau",
+"administration",
+"Public Policy and Administration"
+],
+"wikidata": "Q31728",
+"field": "33"
+},
+{
+"id": "1704",
+"name": "Computer Graphics and Computer-Aided Design",
+"description": "sub-field of computer science",
+"alt": [
+"CG"
+],
+"wikidata": "Q150971",
+"field": "17"
+},
+{
+"id": "2508",
+"name": "Surfaces, Coatings and Films",
+"description": "any adherent layer that covers a surface",
+"alt": [
+"surface coating",
+"coat"
+],
+"wikidata": "Q1570182",
+"field": "25"
+},
+{
+"id": "2706",
+"name": "Critical Care and Intensive Care Medicine",
+"description": "medical care subspecialty, treating critically ill",
+"alt": [
+"critical care medicine",
+"intensive care",
+"critical care",
+"ICM"
+],
+"wikidata": "Q679690",
+"field": "27"
+},
+{
+"id": "3202",
+"name": "Applied Psychology",
+"description": "application of psychological theories or findings",
+"alt": [
+"Psychology, Applied"
+],
+"wikidata": "Q538904",
+"field": "32"
+},
+{
+"id": "2711",
+"name": "Emergency Medicine",
+"description": "medical specialty concerned with care for patients who require immediate medical attention",
+"alt": [
+"accident and emergency medicine",
+"emergency care"
+],
+"wikidata": "Q2861470",
+"field": "27"
+},
+{
+"id": "2724",
+"name": "Internal Medicine",
+"description": "medical specialty dealing with the prevention, diagnosis, and treatment of  diseases of internal organs",
+"alt": [],
+"wikidata": "Q11180",
+"field": "27"
+},
+{
+"id": "2304",
+"name": "Environmental Chemistry",
+"description": "scientific study of the chemical and biochemical phenomena that occur in natural places",
+"alt": [],
+"wikidata": "Q321355",
+"field": "23"
+},
+{
+"id": "3004",
+"name": "Pharmacology",
+"description": "branch of biology concerning drugs",
+"alt": [
+"therapeutics"
+],
+"wikidata": "Q128406",
+"field": "30"
+},
+{
+"id": "3005",
+"name": "Toxicology",
+"description": "scientific study of the harmful effects that chemicals, substances, or situations can have on living organisms and the environment",
+"alt": [],
+"wikidata": "Q7218",
+"field": "30"
+},
+{
+"id": "1709",
+"name": "Human-Computer Interaction",
+"description": "academic discipline",
+"alt": [
+"HCI",
+"computer-human Interaction"
+],
+"wikidata": "Q207434",
+"field": "17"
+},
+{
+"id": "2733",
+"name": "Otorhinolaryngology",
+"description": "surgical subspeciality concerned with ear, nose, and throat conditions",
+"alt": [
+"ENT",
+"otolaryngology-head and neck surgery",
+"ear, nose, and throat diseases",
+"ENT diseases",
+"oto-rhino-laryngology"
+],
+"wikidata": "Q189553",
+"field": "27"
+},
+{
+"id": "2922",
+"name": "Research and Theory",
+"description": "systematic study undertaken to increase knowledge",
+"alt": [
+"systematic inquiry"
+],
+"wikidata": "Q42240",
+"field": "29"
+},
+{
+"id": "2717",
+"name": "Geriatrics and Gerontology",
+"description": "specialty that focuses on health care of elderly people",
+"alt": [
+"geriatric medicine",
+"medical gerontology",
+"Geriatrics",
+"aged health care"
+],
+"wikidata": "Q10384",
+"field": "27"
+},
+{
+"id": "2212",
+"name": "Ocean Engineering",
+"description": "engineering of devices within the ocean environment",
+"alt": [],
+"wikidata": "Q26229359",
+"field": "22"
+},
+{
+"id": "2808",
+"name": "Neurology",
+"description": "medical specialty dealing with disorders of the nervous system",
+"alt": [
+"Neuro",
+"neuromedicine"
+],
+"wikidata": "Q83042",
+"field": "28"
+},
+{
+"id": "1303",
+"name": "Biochemistry",
+"description": "study of chemical processes in living organisms",
+"alt": [
+"biological chemistry"
+],
+"wikidata": "Q7094",
+"field": "13"
+},
+{
+"id": "3605",
+"name": "Health Information Management",
+"description": "academic discipline",
+"alt": [
+"health management science"
+],
+"wikidata": "Q55693901",
+"field": "36"
+},
+{
+"id": "1706",
+"name": "Computer Science Applications",
+"description": "study of computation",
+"alt": [
+"computing science",
+"CS",
+"Computer Science",
+"science of computing",
+"information processing science",
+"computer sciences",
+"computing sciences",
+"sciences of computing",
+"computation science",
+"computing",
+"computer studies",
+"comp sci",
+"comp. sci",
+"comp. sci.",
+"compsci",
+"informatics"
+],
+"wikidata": "Q21198",
+"field": "17"
+},
+{
+"id": "2503",
+"name": "Ceramics and Composites",
+"description": "inorganic, nonmetallic solid prepared by the action of heat",
+"alt": [
+"ceramics",
+"pottery",
+"ceramic material"
+],
+"wikidata": "Q45621",
+"field": "25"
+},
+{
+"id": "2602",
+"name": "Algebra and Number Theory",
+"description": "part of mathematics in which letters and other symbols are used to represent numbers and quantities in formulae and equation",
+"alt": [
+"Aljebra",
+"Algebra (mathematics)",
+"ALGEBRA",
+"Cossic art",
+"Rule of Coss"
+],
+"wikidata": "Q3968",
+"field": "26"
+},
+{
+"id": "1802",
+"name": "Information Systems and Management",
+"description": "organisational activity concerning information lifecycle",
+"alt": [],
+"wikidata": "Q579488",
+"field": "18"
+},
+{
+"id": "3404",
+"name": "Small Animals",
+"description": "kingdom of multicellular eukaryotic organisms",
+"alt": [],
+"wikidata": "Q729",
+"field": "34"
+},
+{
+"id": "1206",
+"name": "Conservation",
+"description": "practice of protecting the natural environment by individuals, organizations and governments",
+"alt": [
+"environmental preservation",
+"environment protection",
+"environmental conservation"
+],
+"wikidata": "Q832237",
+"field": "12"
+},
+{
+"id": "2607",
+"name": "Discrete Mathematics and Combinatorics",
+"description": "study of discrete mathematical structures",
+"alt": [
+"finite mathematics"
+],
+"wikidata": "Q121416",
+"field": "26"
+},
+{
+"id": "2402",
+"name": "Applied Microbiology and Biotechnology",
+"description": "study of microscopic organisms",
+"alt": [],
+"wikidata": "Q7193",
+"field": "24"
+},
+{
+"id": "2406",
+"name": "Virology",
+"description": "study of viruses",
+"alt": [],
+"wikidata": "Q7215",
+"field": "24"
+},
+{
+"id": "3311",
+"name": "Safety Research",
+"description": "research discipline",
+"alt": [],
+"wikidata": "Q998500",
+"field": "33"
+},
+{
+"id": "3616",
+"name": "Speech and Hearing",
+"description": "interdisciplinary field focused on the study of speech, language, and hearing processes and disorders, encompassing assessment, diagnosis, and treatment of communication and auditory impairments",
+"alt": [],
+"wikidata": "Q42195840",
+"field": "36"
+},
+{
+"id": "2611",
+"name": "Modeling and Simulation",
+"description": "use of models – physical, mathematical, or otherwise logical representation of a system, entity, phenomenon, or process – as a basis for simulations – methods for implementing a model (either statically or) over time",
+"alt": [],
+"wikidata": "Q6888384",
+"field": "26"
+},
+{
+"id": "2726",
+"name": "Microbiology (medical)",
+"description": "study of microscopic organisms",
+"alt": [],
+"wikidata": "Q7193",
+"field": "27"
+},
+{
+"id": "1305",
+"name": "Biotechnology",
+"description": "use of living systems and organisms to develop or make useful products",
+"alt": [
+"biotech",
+"BT"
+],
+"wikidata": "Q7108",
+"field": "13"
+},
+{
+"id": "3003",
+"name": "Pharmaceutical Science",
+"description": "area of study concerned with drugs at every stage, from design to disposition",
+"alt": [
+"branch of pharmacy",
+"field of pharmacy",
+"pharmacy discipline",
+"pharmaceutical sciences",
+"Technology, Pharmaceutical",
+"pharmaceutical technology"
+],
+"wikidata": "Q7180763",
+"field": "30"
+},
+{
+"id": "1304",
+"name": "Biophysics",
+"description": "study of biological systems using methods from the physical sciences",
+"alt": [
+"biological physics"
+],
+"wikidata": "Q7100",
+"field": "13"
+},
+{
+"id": "3307",
+"name": "Human Factors and Ergonomics",
+"description": "study of designing equipment and devices that fit the human body and its cognitive abilities",
+"alt": [
+"human factors"
+],
+"wikidata": "Q1750812",
+"field": "33"
+},
+{
+"id": "2807",
+"name": "Endocrine and Autonomic Systems",
+"description": "medical specialty",
+"alt": [],
+"wikidata": "Q162606",
+"field": "28"
+},
+{
+"id": "1315",
+"name": "Structural Biology",
+"description": "study of molecular structures in biology",
+"alt": [],
+"wikidata": "Q908902",
+"field": "13"
+},
+{
+"id": "1200",
+"name": "General Arts and Humanities",
+"description": "study of the products of human culture such as art, historical artifacts etc",
+"alt": [
+"arts and humanities"
+],
+"wikidata": "Q80083",
+"field": "12"
+},
+{
+"id": "2723",
+"name": "Immunology and Allergy",
+"description": "branch of medicine studying the immune system",
+"alt": [
+"allergy and immunology"
+],
+"wikidata": "Q101929",
+"field": "27"
+},
+{
+"id": "3300",
+"name": "General Social Sciences",
+"description": "academic disciplines concerned with society and the relationships between individuals in society",
+"alt": [
+"social sciences",
+"social sciences (general)",
+"political sciences"
+],
+"wikidata": "Q34749",
+"field": "33"
+},
+{
+"id": "2104",
+"name": "Nuclear Energy and Engineering",
+"description": "power generated from nuclear reactions",
+"alt": [
+"nuclear energy",
+"atomic energy"
+],
+"wikidata": "Q12739",
+"field": "21"
+},
+{
+"id": "3506",
+"name": "Periodontics",
+"description": "field of dentistry",
+"alt": [],
+"wikidata": "Q938196",
+"field": "35"
+},
+{
+"id": "3319",
+"name": "Life-span and Life-course Studies",
+"description": "duration of life for an organism",
+"alt": [
+"life span",
+"lifespan"
+],
+"wikidata": "Q22675021",
+"field": "33"
+},
+{
+"id": "1506",
+"name": "Filtration and Separation",
+"description": "separating components suspended in a fluid based on granularity properties relying on a filter device",
+"alt": [],
+"wikidata": "Q244772",
+"field": "15"
+},
+{
+"id": "2716",
+"name": "Genetics (clinical)",
+"description": "science of genes, heredity, and variation in living organisms",
+"alt": [
+"genetic science"
+],
+"wikidata": "Q7162",
+"field": "27"
+},
+{
+"id": "3102",
+"name": "Acoustics and Ultrasonics",
+"description": "science that deals with the study of all mechanical waves in gases, liquids, and solids including vibration, sound, ultrasound and infrasound",
+"alt": [],
+"wikidata": "Q82811",
+"field": "31"
+},
+{
+"id": "2809",
+"name": "Sensory Systems",
+"description": "ability to interpret the surrounding environment using light in the visible spectrum",
+"alt": [
+"sense of sight",
+"vision",
+"sensory visual perception",
+"seeing",
+"sight"
+],
+"wikidata": "Q162668",
+"field": "28"
+},
+{
+"id": "1503",
+"name": "Catalysis",
+"description": "process of increasing the rate of a chemical reaction",
+"alt": [],
+"wikidata": "Q82264",
+"field": "15"
+},
+{
+"id": "2702",
+"name": "Anatomy",
+"description": "study of the structure and parts of organisms",
+"alt": [
+"general anatomy"
+],
+"wikidata": "Q514",
+"field": "27"
+},
+{
+"id": "3002",
+"name": "Drug Discovery",
+"description": "the process by which new candidate medications are discovered",
+"alt": [],
+"wikidata": "Q1418791",
+"field": "30"
+},
+{
+"id": "3607",
+"name": "Medical Laboratory Technology",
+"description": "equipment and software used in medical laboratories",
+"alt": [
+"clinical laboratory technology"
+],
+"wikidata": "Q28119945",
+"field": "36"
+},
+{
+"id": "2102",
+"name": "Energy Engineering and Power Technology",
+"description": "broad field of engineering dealing with energy",
+"alt": [
+"energy systems engineering"
+],
+"wikidata": "Q3353193",
+"field": "21"
+},
+{
+"id": "2742",
+"name": "Rehabilitation",
+"description": "process to return a person to their formerly existing mental and health condition",
+"alt": [
+"rehab"
+],
+"wikidata": "Q2795791",
+"field": "27"
+},
+{
+"id": "1403",
+"name": "Business and International Management",
+"description": "administration of a profit-oriented enterprise",
+"alt": [
+"business management"
+],
+"wikidata": "Q2043282",
+"field": "14"
+},
+{
+"id": "3505",
+"name": "Orthodontics",
+"description": "specialty of dentistry that deals with the diagnosis, prevention, and correction of malpositioned teeth and jaws, and misaligned bite patterns",
+"alt": [
+"orthodontia"
+],
+"wikidata": "Q118301",
+"field": "35"
+},
+{
+"id": "2704",
+"name": "Biochemistry (medical)",
+"description": "study of chemical processes in living organisms",
+"alt": [
+"biological chemistry"
+],
+"wikidata": "Q7094",
+"field": "27"
+},
+{
+"id": "3611",
+"name": "Pharmacy",
+"description": "science that studies the chemical, pharmacological and pharmaceutical properties of drugs",
+"alt": [
+"pharmaceutics"
+],
+"wikidata": "Q614304",
+"field": "36"
+},
+{
+"id": "2214",
+"name": "Media Technology",
+"description": "field of study and practice that explores the development, application, and impact of digital and media technologies in communication, entertainment, and information dissemination",
+"alt": [],
+"wikidata": "Q1916441",
+"field": "22"
+},
+{
+"id": "3609",
+"name": "Occupational Therapy",
+"description": "therapy to increase skills related to work or independent living",
+"alt": [],
+"wikidata": "Q380141",
+"field": "36"
+},
+{
+"id": "2612",
+"name": "Numerical Analysis",
+"description": "study of algorithms that use numerical approximation for the problems of mathematical analysis",
+"alt": [
+"numerical computation",
+"numerical mathematics",
+"numerical modelling"
+],
+"wikidata": "Q11216",
+"field": "26"
+},
+{
+"id": "2714",
+"name": "Family Practice",
+"description": "medical specialty",
+"alt": [
+"general medicine"
+],
+"wikidata": "Q3505712",
+"field": "27"
+},
+{
+"id": "2910",
+"name": "Issues, ethics and legal aspects",
+"description": "branch of philosophy that systematizes, defends, and recommends concepts of right and wrong conduct",
+"alt": [
+"ethical theory",
+"Ethics",
+"êthikê"
+],
+"wikidata": "Q9465",
+"field": "29"
+},
+{
+"id": "1800",
+"name": "General Decision Sciences",
+"description": "branch of applied probability theory",
+"alt": [
+"theory of choice",
+"decision sciences",
+"decision science"
+],
+"wikidata": "Q177571",
+"field": "18"
+},
+{
+"id": "2500",
+"name": "General Materials Science",
+"description": "research, discovery and design of physical materials (especially solids)",
+"alt": [
+"materials science and engineering",
+"Materials Science",
+"material science",
+"Materials of engineering and construction. Mechanics of materials"
+],
+"wikidata": "Q228736",
+"field": "25"
+},
+{
+"id": "2718",
+"name": "Health Informatics",
+"description": "discipline at the intersection of information science, computer science, and health care",
+"alt": [
+"medical informatics",
+"healthcare informatics",
+"clinical informatics"
+],
+"wikidata": "Q870895",
+"field": "27"
+},
+{
+"id": "1804",
+"name": "Statistics, Probability and Uncertainty",
+"description": "study of the collection, analysis, interpretation, and presentation of data",
+"alt": [
+"Stats",
+"Statistical Sciences"
+],
+"wikidata": "Q12483",
+"field": "18"
+},
+{
+"id": "1508",
+"name": "Process Chemistry and Technology",
+"description": "arm of pharmaceutical chemistry concerned with the development and optimization of a synthetic scheme and pilot plant procedure to manufacture compounds for the drug development phase",
+"alt": [],
+"wikidata": "Q17076263",
+"field": "15"
+},
+{
+"id": "1603",
+"name": "Electrochemistry",
+"description": "branch of chemistry",
+"alt": [],
+"wikidata": "Q7877",
+"field": "16"
+},
+{
+"id": "1310",
+"name": "Endocrinology",
+"description": "medical specialty",
+"alt": [],
+"wikidata": "Q162606",
+"field": "13"
+},
+{
+"id": "2747",
+"name": "Transplantation",
+"description": "moving of an organ or tissue from one body or body region to another",
+"alt": [
+"transplant",
+"transplant surgery",
+"transplantation surgery",
+"organ transplantation",
+"allotransplantation",
+"allograft"
+],
+"wikidata": "Q105196",
+"field": "27"
+},
+{
+"id": "1308",
+"name": "Clinical Biochemistry",
+"description": "study of chemical processes in living organisms",
+"alt": [
+"biological chemistry"
+],
+"wikidata": "Q7094",
+"field": "13"
+},
+{
+"id": "1314",
+"name": "Physiology",
+"description": "science regarding function of organisms or living systems",
+"alt": [],
+"wikidata": "Q521",
+"field": "13"
+},
+{
+"id": "2100",
+"name": "General Energy",
+"description": "study of energy in physical systems, its sources, technology, management, and impacts",
+"alt": [],
+"wikidata": "Q11379",
+"field": "21"
+},
+{
+"id": "3402",
+"name": "Equine",
+"description": "domesticated four-footed mammal from the equine family",
+"alt": [],
+"wikidata": "Q726",
+"field": "34"
+},
+{
+"id": "3200",
+"name": "General Psychology",
+"description": "branch of psychology that studies the mental functions, behaviors, and processes of individuals, exploring concepts such as perception, cognition, emotion, and motivation",
+"alt": [],
+"wikidata": "Q1361345",
+"field": "32"
+},
+{
+"id": "2806",
+"name": "Developmental Neuroscience",
+"description": "scientific study of the nervous system",
+"alt": [
+"neurobiology",
+"neurosciences"
+],
+"wikidata": "Q207011",
+"field": "28"
+},
+{
+"id": "2614",
+"name": "Theoretical Computer Science",
+"description": "subfield of computer science and mathematics",
+"alt": [
+"theoretical CS",
+"CS theory",
+"TCS"
+],
+"wikidata": "Q2878974",
+"field": "26"
+},
+{
+"id": "3604",
+"name": "Emergency Medical Services",
+"description": "type of emergency service dedicated to providing out-of-hospital acute medical care and transport to definitive care",
+"alt": [
+"EMS",
+"🚑"
+],
+"wikidata": "Q860447",
+"field": "36"
+},
+{
+"id": "2802",
+"name": "Behavioral Neuroscience",
+"description": "field of scientific study",
+"alt": [
+"biological psychology",
+"biopsychology",
+"psychobiology",
+"biopsych"
+],
+"wikidata": "Q846566",
+"field": "28"
+},
+{
+"id": "1504",
+"name": "Chemical Health and Safety",
+"description": "prevention of occupational hazards",
+"alt": [],
+"wikidata": "Q1069289",
+"field": "15"
+},
+{
+"id": "2911",
+"name": "Leadership and Management",
+"description": "ability or activity of an individual or organization to guide other individuals, teams, or entire organizations",
+"alt": [],
+"wikidata": "Q484275",
+"field": "29"
+},
+{
+"id": "1108",
+"name": "Horticulture",
+"description": "agriculture of plants",
+"alt": [
+"greenhouse horticulture",
+"plant culture"
+],
+"wikidata": "Q48803",
+"field": "11"
+},
+{
+"id": "1302",
+"name": "Aging",
+"description": "biological processes in a human body coupled to increasing age",
+"alt": [
+"human aging"
+],
+"wikidata": "Q332154",
+"field": "13"
+},
+{
+"id": "3603",
+"name": "Complementary and Manual Therapy",
+"description": "therapeutic practice not currently considered an integral part of conventional allopathic medical practice",
+"alt": [
+"complementary therapies",
+"alternative medicine therapy",
+"complementary therapy (regime/therapy)",
+"complementary therapy, regime/therapy"
+],
+"wikidata": "Q64831118",
+"field": "36"
+},
+{
+"id": "3206",
+"name": "Neuropsychology and Physiological Psychology",
+"description": "study of the brain related to specific psychological processes and behaviors",
+"alt": [],
+"wikidata": "Q3872",
+"field": "32"
+},
+{
+"id": "1309",
+"name": "Developmental Biology",
+"description": "explores the processes by which individual organisms grow and develop (ontogeny)",
+"alt": [],
+"wikidata": "Q213713",
+"field": "13"
+},
+{
+"id": "2803",
+"name": "Biological Psychiatry",
+"description": "approach to psychiatry that aims to understand mental disorder in terms of the biological function of the nervous system",
+"alt": [
+"biopsychiatry"
+],
+"wikidata": "Q2706176",
+"field": "28"
+},
+{
+"id": "1313",
+"name": "Molecular Medicine",
+"description": "medical specialty and academic discipline",
+"alt": [],
+"wikidata": "Q3523816",
+"field": "13"
+},
+{
+"id": "2200",
+"name": "General Engineering",
+"description": "applied science",
+"alt": [
+"basic engineering",
+"Engineering (profession)",
+"Engineering (practice)",
+"Engineering (skill)"
+],
+"wikidata": "Q11023",
+"field": "22"
+},
+{
+"id": "2605",
+"name": "Computational Mathematics",
+"description": "area of mathematics",
+"alt": [
+"computation"
+],
+"wikidata": "Q1122491",
+"field": "26"
+},
+{
+"id": "3608",
+"name": "Medical Terminology",
+"description": "language used in the field of medicine to precisely describe the human body including its components, processes, conditions affecting it, and procedures performed upon it",
+"alt": [
+"terminology of medicine"
+],
+"wikidata": "Q1192539",
+"field": "36"
+},
+{
+"id": "1502",
+"name": "Bioengineering",
+"description": "application of biology and engineering to create useful products",
+"alt": [
+"biological engineering",
+"Biological Engineering"
+],
+"wikidata": "Q580689",
+"field": "15"
+},
+{
+"id": "3614",
+"name": "Radiological and Ultrasound Technology",
+"description": "specialty that uses medical imaging to diagnose and treat diseases seen within the body",
+"alt": [],
+"wikidata": "Q77604",
+"field": "36"
+}
+]
+}

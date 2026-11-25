@@ -1,0 +1,3 @@
+{"query": "Bellman equation and value iteration convergence", "relevant_doc_substrings": ["Reinforcement_Learning/"], "topic": "Reinforcement_Learning", "type": "exact"}
+{"query": "why does a discount factor below one make the backup a contraction", "relevant_doc_substrings": ["Reinforcement_Learning/"], "topic": "Reinforcement_Learning", "type": "concept"}
+{"query": "scaled dot-product attention", "relevant_doc_substrings": ["Deep_Learning/"], "topic": "Deep_Learning", "type": "exact"}

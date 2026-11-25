@@ -1,0 +1,3 @@
+{"query": "give me an overview of graph theory", "name": "graph theory", "hub": "math.discrete.graph_theory", "relevant_doc_substrings": ["Graph_Theory/"], "type": "overview"}
+{"query": "what does the knowledge base hold on reinforcement learning", "name": "reinforcement learning", "hub": "cs.ai.rl", "relevant_doc_substrings": ["Reinforcement_Learning/"], "type": "overview"}
+{"query": "overview of deep learning", "name": "deep learning", "hub": "cs.ai.dl", "relevant_doc_substrings": ["Deep_Learning/"], "type": "overview"}

@@ -1,0 +1,18 @@
+# Core (all MIT/BSD/Apache-2.0). Python 3.11.
+numpy==1.24.3
+scipy==1.15.3
+faiss-cpu==1.7.4
+torch==2.10.0
+transformers==4.50.3
+tokenizers==0.21.1
+sentence-transformers==5.2.2
+bm25s==0.3.16
+PyStemmer==3.1.0
+networkx==3.4.2
+pypdf==6.16.2
+requests==2.32.3
+tqdm==4.65.0
+# Optional LLM entity extraction (build_knowledge.py --llm)
+anthropic==1.11.0
+# tests
+pytest==9.0.3

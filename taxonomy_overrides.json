@@ -1,0 +1,4 @@
+{
+  "_doc": "Human edits to the topic taxonomy; they survive rebuilds. Keys of 'nodes' are topic ids. Change any field (label, parent, aliases, seeds, negative, related, status). Retire a node with \"status\": \"deprecated\", or \"status\": \"replaced\" plus \"replaced_by\": \"<new id>\". A new id with a parent adds a node. Then run: python kb_topics.py build",
+  "nodes": {}
+}

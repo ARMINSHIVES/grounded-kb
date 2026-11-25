@@ -1,0 +1,4 @@
+# Optional, AGPL-3.0: better PDF layout (headings, tables, columns). Not installed by requirements.txt.
+# Installing it is your choice; if you distribute a build that bundles it, the AGPL applies to that bundle.
+pymupdf==2.1
+pymupdf4llm==2.1

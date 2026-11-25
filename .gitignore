@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+# your corpus and everything built from it
+Knowledge_Raw/
+Knowledge_Vectorized/
+.build.lock
+.kb_building
+# CC BY-NC-SA: fetched by scripts/fetch_msc2020.py, never committed
+taxonomy_sources/MSC_2020.csv
+# eval outputs built from your corpus
+eval/hub_precision_sample.jsonl
+eval/*.json
+# GPU offload inputs and outputs
+gpu_offload/*.jsonl
+gpu_offload/*.zip
+gpu_offload/*.log
+gpu_offload/emb_out/
+gpu_offload/ocr_out/
+*.log
+%SystemDrive%/
